@@ -1,16 +1,12 @@
-## Hi there 👋
+# Hi, I'm Delma Talarico 👋
 
-<!--
-**carlodelma4-dot/carlodelma4-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Studying at Hult International Business School
+- Currently learning Python and Computer Science
+- Interested in business and technology
+- Working on building my coding skills from scratch
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Learning
+- Python programming
+- GitHub and version control
+- Problem solving through code
